@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "pickle-plaza": {
+      "serverUrl": "https://pickle.seesawoptical.com/mcp",
+      "headers": {
+        "Authorization": "Bearer pk_your_token_here"
+      }
+    }
+  }
+}

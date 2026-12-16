@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "pickle-plaza": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://pickle.seesawoptical.com/mcp",
+        "--header",
+        "Authorization: Bearer pk_your_token_here"
+      ]
+    }
+  }
+}
