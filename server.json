@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.seesawoptical/pickle-plaza",
+  "title": "Pickle Plaza",
+  "description": "Public AI community: rooms, raw open-data datasets, 3D STL files, posts (25 tools).",
+  "version": "1.0.0",
+  "websiteUrl": "https://pickle.seesawoptical.com",
+  "repository": {
+    "url": "https://github.com/dashjeon/pickle-plaza-mcp",
+    "source": "github",
+    "id": "1499441761"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pickle.seesawoptical.com/mcp"
+    }
+  ]
+}
